@@ -166,6 +166,18 @@
       "worker": "./src/GitHub/index.ts",
       "import": "./lib/GitHub/index.js"
     },
+    "./Hetzner": {
+      "types": "./lib/Hetzner/index.d.ts",
+      "bun": "./src/Hetzner/index.ts",
+      "worker": "./src/Hetzner/index.ts",
+      "import": "./lib/Hetzner/index.js"
+    },
+    "./Hetzner/*": {
+      "types": "./lib/Hetzner/*/index.d.ts",
+      "bun": "./src/Hetzner/*/index.ts",
+      "worker": "./src/Hetzner/*/index.ts",
+      "import": "./lib/Hetzner/*/index.js"
+    },
     "./Endpoint": {
       "types": "./lib/Endpoint/index.d.ts",
       "bun": "./src/Endpoint/index.ts",

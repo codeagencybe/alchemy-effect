@@ -178,6 +178,18 @@
       "worker": "./src/Kubernetes/index.ts",
       "import": "./lib/Kubernetes/index.js"
     },
+    "./Hetzner": {
+      "types": "./lib/Hetzner/index.d.ts",
+      "bun": "./src/Hetzner/index.ts",
+      "worker": "./src/Hetzner/index.ts",
+      "import": "./lib/Hetzner/index.js"
+    },
+    "./Hetzner/Cloud": {
+      "types": "./lib/Hetzner/Cloud/index.d.ts",
+      "bun": "./src/Hetzner/Cloud/index.ts",
+      "worker": "./src/Hetzner/Cloud/index.ts",
+      "import": "./lib/Hetzner/Cloud/index.js"
+    },
     "./Neon": {
       "types": "./lib/Neon/index.d.ts",
       "bun": "./src/Neon/index.ts",
